@@ -1,0 +1,42 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# LangChain Ecosystem - Let pip resolve versions
+langchain
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langgraph
+langsmith
+
+# Vector Database
+chromadb
+
+# LLM Providers
+openai
+anthropic
+google-generativeai
+
+# Memory & Caching
+redis
+
+# Document Processing
+pypdf
+python-multipart
+python-docx
+
+# Utilities
+python-dotenv
+httpx
+aiofiles
+
+# Monitoring & Logging
+structlog
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
